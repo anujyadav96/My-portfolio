@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anuj — Portfolio</title>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+<body>
+
+  <!-- Header / Nav -->
+  <header>
+    <div class="nav container">
+      <div class="logo">Anuj <span class="logo-sub">Portfolio</span></div>
+
+      <nav>
+        <ul id="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact" class="cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="hamburger" aria-label="Toggle menu" title="Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section id="home" class="hero" data-aos="fade-up">
+      <div class="hero-card">
+        <div class="profile">
+          <img src="profile.jpg" alt="Anuj profile photo" />
+        </div>
+        <div class="hero-content">
+          <h1>Hi, I'm <span class="accent-name">Anuj</span> 👋</h1>
+          <h3 class="typewriter" aria-live="polite"></h3>
+          <p class="lead">Aspiring Full-Stack & AIML engineer — building modern, responsive web apps and intelligent systems.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Hire Me</a>
+            <a class="btn secondary" href="AnujKumar_Resume.pdf" download>Download Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section" data-aos="fade-up">
+      <div class="section-head">
+        <h2>About Me</h2>
+        <p class="section-sub">B.Tech (AIML) — graduating 2027 • Java, Python, React</p>
+      </div>
+
+      <div class="container text-card" data-aos="fade-up" data-aos-delay="80">
+  
+  <p>
+  I am a passionate B.Tech 3rd year student specializing in Artificial Intelligence and Machine Learning (AIML). 
+  I have a strong interest in Full-Stack Web Development, AI technologies, and problem-solving. 
+  Skilled in Java, Python, HTML, CSS, JavaScript, React, and Node.js, I enjoy creating responsive web applications 
+  and learning modern technologies. I am always eager to improve my technical skills, work on real-world projects, 
+  and grow as a software developer.
+</p>
+        
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section dark" data-aos="fade-up">
+      <div class="section-head">
+        <h2>Skills</h2>
+        <p class="section-sub">Technologies & Tools I use</p>
+      </div>
+
+      <div class="grid skills-grid" data-aos="fade-up" data-aos-delay="80">
+        <div class="skill">HTML & CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">Machine Learning</div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section" data-aos="fade-up">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p class="section-sub">A few highlights</p>
+      </div>
+
+      <div class="grid projects-grid" data-aos="fade-up" data-aos-delay="80">
+        <article class="project-card">
+          <img src="project1.jpg" alt="Portfolio project image" />
+          <div class="project-body">
+            <h3>Portfolio Website</h3>
+            <p>A modern portfolio to showcase my work and skills.</p>
+            <div class="project-links">
+              <a class="btn secondary" href="#" target="_blank">Live Demo</a>
+              <a class="btn" href="https://github.com/anujyadav96" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="project2.jpg" alt="E-commerce project image" />
+          <div class="project-body">
+            <h3>E-commerce App</h3>
+            <p>Shopping app built with React + Firebase.</p>
+            <div class="project-links">
+              <a class="btn secondary" href="#" target="_blank">Live Demo</a>
+              <a class="btn" href="https://github.com/anujyadav96" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Achievements (optional compact) -->
+    <section id="achievements" class="section dark" data-aos="fade-up">
+      <div class="section-head">
+        <h2>Achievements</h2>
+        <p class="section-sub">Certificates & Sports</p>
+      </div>
+
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px;">
+        <div class="achievement-card">
+          <img src="cert1.jpg" alt="certificate 1" />
+          <div><strong>Web Dev Bootcamp</strong><div class="muted">3-month intensive</div></div>
+        </div>
+        <div class="achievement-card">
+          <img src="cert2.jpg" alt="certificate 2" />
+          <div><strong>Python Certification</strong><div class="muted">Scripting & problem solving</div></div>
+        </div>
+        <div class="achievement-card">
+          <img src="sports.jpg" alt="sports" />
+          <div><strong>Sports</strong><div class="muted">Multiple relay & sprint medals</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" data-aos="fade-up">
+      <div class="section-head">
+        <h2>Contact Me</h2>
+        <p class="section-sub">Let's build something great together</p>
+      </div>
+
+      <div class="contact-wrap container" data-aos="fade-up" data-aos-delay="80">
+        <!-- Form (kept simple/formspree placeholder) -->
+        <form class="contact-form" action="https://formspree.io/f/yourFormID" method="POST">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Your email" required />
+          <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+
+        <!-- Contact Links panel -->
+        <aside class="contact-info" aria-label="Contact info">
+          <p><strong><i class="fa-solid fa-envelope"></i> Email:</strong>
+            <a class="contact-link" href="mailto:anujyadav639645@gmail.com">anujyadav639645@gmail.com</a></p>
+
+          <p><strong><i class="fa-brands fa-linkedin"></i> LinkedIn:</strong>
+            <a class="contact-link" href="https://www.linkedin.com/in/anuj-kumar-32993a292" target="_blank" rel="noopener">linkedin.com/in/anuj-kumar-32993a292</a></p>
+
+          <p><strong><i class="fa-brands fa-github"></i> GitHub:</strong>
+            <a class="contact-link" href="https://github.com/anujyadav96" target="_blank" rel="noopener">github.com/anujyadav96</a></p>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Anuj Kumar • Built with ❤️</p>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scroll-top" aria-label="Scroll to top" title="Go to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
